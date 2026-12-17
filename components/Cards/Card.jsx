@@ -18,6 +18,7 @@ const Card = (props) => {
     duration,
     description,
     company,
+    location,
     institution,
     qualification,
     certificate,
@@ -76,6 +77,9 @@ const Card = (props) => {
             </div>
             <p className="text-base">
               {type !== "experience" && type !== "education" ? null : duration}
+              {type === "experience" && location && (
+                <span className="text-accent"> · {location}</span>
+              )}
             </p>
           </div>
 
